@@ -1,0 +1,35 @@
+selection:
+  electron:
+    abs_eta_max: 2.47
+    crack_veto: [1.37, 1.52]
+    pt_min_GeV: 28
+    isolation_fraction_max: 0.12
+  muon:
+    abs_eta_max: 2.5
+    pt_min_GeV: 28
+  veto_lepton_pt_min_GeV: 10
+  jets:
+    algorithm: anti-kT
+    radius: 0.4
+    count: 2
+    pt_min_GeV: 30
+    abs_eta_max: 4.5
+  btag:
+    count: 1
+    abs_eta_max: 2.5
+    efficiencies: {b: 0.60, c: 0.035, light: 0.0007}
+  missing_et_min_GeV: 30
+  mtW_min_GeV: 50
+  lepton_delta_phi_jet1_pt_min_GeV: '40 * abs(delta_phi) / pi'
+  mlb_max_GeV: 160
+  dnn_min: 0.93
+  forward_jet_veto:
+    abs_eta_min: 2.3
+    pt_window_GeV: [30, 35]
+weights:
+  electron_id: 0.80
+  electron_trigger: 0.96
+  muon_id: 0.97
+  muon_isolation: 0.87
+  muon_trigger_central: 0.70
+  muon_trigger_forward: 0.87

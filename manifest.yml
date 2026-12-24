@@ -1,0 +1,32 @@
+project: tqqq-atlas-reproduction
+paper_pdf: 2612.29509v1.pdf
+versions:
+  madgraph: 3.7.3
+  smeftsim: 3.0.2
+  pythia: 8.317
+  delphes: 3.5.1
+  root: 6.32.04
+  pdf: NNPDF30_nlo_as_0118
+  tune: A14
+benchmark:
+  operator: O_uu^(3111)
+  smeftsim_parameter: cuuRe1113
+  coefficient: 1
+  lambda_GeV: 1000
+  processes:
+    - uu > tu
+    - u~u~ > t~u~
+  top_decay:
+    - t > b l+ vl
+    - t~ > b~ l- vl~
+selection:
+  leptons: exactly_one_pt_gt_28_GeV
+  jets: exactly_two_pt_gt_30_GeV_abs_eta_lt_4.5
+  btags: exactly_one_abs_eta_lt_2.5_DL1r_60pct
+  met_GeV: 30
+  mtW_GeV: 50
+  m_lb_GeV: 160
+  Dnn: '> 0.93 for 2026 differential analysis'
+random_seeds:
+  mg5: 3111
+  pythia: 3111

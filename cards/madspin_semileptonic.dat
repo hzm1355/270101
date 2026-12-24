@@ -1,0 +1,5 @@
+# MadSpin decay card for semileptonic top and antitop channels
+set spinmode onshell
+decay t > b l+ vl
+decay t~ > b~ l- vl~
+launch

@@ -1,0 +1,6 @@
+Host-side checks
+
+- Source archives are present and SHA256 hashes are in `source_sha256.txt`.
+- `SMEFTsim_general_MwScheme_UFO` was copied into the MadGraph `models/` directory.
+- The supplied MadGraph launcher is a Linux-oriented executable script. Running it directly from PowerShell failed because it tried to execute a Windows path through a Unix shell. Use WSL2 or a Linux host for the actual import and event generation.
+- WSL distribution enumeration returned `E_ACCESSDENIED` in this managed session, so no Linux build was run here.

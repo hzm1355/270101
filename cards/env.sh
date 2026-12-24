@@ -1,0 +1,11 @@
+# Environment variables for Ubuntu/WSL2. Adjust only REPRO_ROOT when relocating.
+export REPRO_ROOT="${REPRO_ROOT:-$HOME/tqqq-repro}"
+export MG5_ROOT="$REPRO_ROOT/software/MG5_aMC_v3_7_3"
+export PYTHIA8_ROOT="$REPRO_ROOT/software/pythia8317"
+export DELPHES_ROOT="$REPRO_ROOT/software/delphes-3.5.1"
+export ROOT_ROOT="$REPRO_ROOT/software/root"
+export LHAPDF_DATA_PATH="$REPRO_ROOT/software/NNPDF30_nlo_as_0118:${LHAPDF_DATA_PATH:-}"
+export PATH="$MG5_ROOT/bin:$PYTHIA8_ROOT/bin:$DELPHES_ROOT:$ROOT_ROOT/bin:${PATH}"
+export LD_LIBRARY_PATH="$PYTHIA8_ROOT/lib:$DELPHES_ROOT:$ROOT_ROOT/lib:${LD_LIBRARY_PATH:-}"
+export PYTHIA8DATA="$PYTHIA8_ROOT/share/Pythia8/xmldoc"
+export PYTHIA8_INCLUDE="$PYTHIA8_ROOT/include/Pythia8"

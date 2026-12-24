@@ -1,0 +1,15 @@
+{ decls }
+namespace TMVA {  }
+
+[ libRMVA.so ]
+# List of selected classes
+class TMVA::MethodC50
+class TMVA::MethodRSNNS
+class TMVA::MethodRSVM
+class TMVA::MethodRXGB
+class TMVA::RMethodBase
+header TMVA/MethodC50.h
+header TMVA/MethodRSNNS.h
+header TMVA/MethodRSVM.h
+header TMVA/MethodRXGB.h
+header TMVA/RMethodBase.h

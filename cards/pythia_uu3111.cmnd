@@ -1,0 +1,10 @@
+# Minimal Pythia 8.317 LHE shower card
+Beams:frameType = 4
+Beams:LHEF = ../events/uu3111_LO/Events/run_01/unweighted_events.lhe
+Main:numberOfEvents = 1000
+Random:seed = 3111
+Tune:pp = 14
+Tune:ee = 7
+PartonLevel:MPI = on
+HadronLevel:all = on
+Next:numberShowers = 0

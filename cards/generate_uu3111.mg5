@@ -1,0 +1,7 @@
+# MadGraph5_aMC@NLO 3.7.3 process card
+import model SMEFTsim_general_MwScheme_UFO
+# O_uu^(3111) and charge conjugate
+# Keep only NP diagrams for the unit-coefficient benchmark.
+generate u u > t u NP=1
+add process u~ u~ > t~ u~ NP=1
+output ../events/uu3111_LO -f

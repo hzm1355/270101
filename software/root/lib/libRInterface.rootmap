@@ -1,0 +1,15 @@
+{ decls }
+namespace ROOT { namespace R {  } }
+
+[ libRInterface.so ]
+# List of selected classes
+class ROOT::R::TRDataFrame
+class ROOT::R::TRFunctionExport
+class ROOT::R::TRFunctionImport
+class ROOT::R::TRInterface
+class ROOT::R::TRObject
+header TRDataFrame.h
+header TRFunctionExport.h
+header TRFunctionImport.h
+header TRInterface.h
+header TRObject.h

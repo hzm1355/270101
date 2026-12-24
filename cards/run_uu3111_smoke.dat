@@ -1,0 +1,13 @@
+# Minimal LO run card for a smoke test. Use inside the generated MG5 process directory.
+# Generated defaults can be retained and these values applied with `set` commands.
+
+set nevents 1000
+set iseed 3111
+set ebeam1 6500
+set ebeam2 6500
+set lhaid 260000
+set pdlabel lhapdf
+set ptj 20
+set etaj 5
+set drjj 0.4
+set dynamical_scale_choice 0

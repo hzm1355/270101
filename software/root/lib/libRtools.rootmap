@@ -1,0 +1,7 @@
+{ decls }
+namespace ROOT { namespace Math {  } }
+
+[ libRtools.so ]
+# List of selected classes
+class ROOT::Math::RMinimizer
+header Math/RMinimizer.h

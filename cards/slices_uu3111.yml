@@ -1,0 +1,15 @@
+operator: O_uu^(3111)
+unit_point: {coefficient: 1, Lambda_GeV: 1000}
+signal:
+  top:
+    - {events: 100000, cross_section_pb: 9.66, truth_range: 'pT(t) < 150 GeV'}
+    - {events: 600000, cross_section_pb: 81.3, truth_range: '150 < pT(t) < 900 GeV'}
+    - {events: 100000, cross_section_pb: 60.0, truth_range: 'pT(t) > 900 GeV'}
+  antitop:
+    - {events: 100000, cross_section_pb: 2.93, truth_range: 'pT(t) < 150 GeV'}
+    - {events: 200000, cross_section_pb: 10.7, truth_range: '150 < pT(t) < 900 GeV'}
+    - {events: 100000, cross_section_pb: 2.02, truth_range: 'pT(t) > 900 GeV'}
+notes:
+  - Signal generation cuts are pT(t) < 300 GeV, 140 < pT(t) < 920 GeV and no cut, then use the ranges above.
+  - The table cross sections are generator level before branching ratios.
+  - The three signal slices are combined with the generator cross section and event count weights.
