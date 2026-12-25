@@ -1,0 +1,118 @@
+EVENT_NOTEBOOK(SEARCHMENT)
+SEARCHMENT（contain）
+
+booksearchment(cube_contain)
+bookwert(loop_filement_deepaplie)//计算循环
+
+ansys_crossiteration_feedback(treenode_dosearchment_newpoint_user_onshipiing)
+user_onshipiing(tree_node)//使用者协议子树节点
+tree_node++
+
+tree.left++
+
+if(tree.node==0)//如果子树在循环深度中达到饱和
+dfs(file_pine)//深度优先搜索文件管线
+dosearch(tree.node)//判定子树节点最优
+
+tree.right++
+
+ansys_deadline(seek_tubine)//分析搜索管线限制
+toyed_filement(coding)//无文件时自动编码
+decode（toyed）
+
+ansys_loopnment(SEARCHMENT)//循环搜索点
+yield（booksheild）//定制视野
+
+yield（floating_yield）//判断视野迁移率
+ansys_clean(booksharpen)//清除尖锐点
+
+dosearch(jeep_FLOATING_yield)//进一步分析jeep迁移率
+yield（dosearchment）//在视野标定范围进行搜索
+
+dosearch(kl)//独立内核
+kernel
+return (default)
+
+do_lopment(sharpen_holden_deepsplite)//深度循环定制尖锐视野深度探测
+
+do_learning_dyraid_book_sharpen(user)//通过使用者协议进行学习
+
+counted(DECLINED)//标定搜索位置
+
+loop_filement_deepaplie(FILE)//文件循环学习与深度释放
+
+COMBINATION(KEPT_removed)//编译条件复用kept
+compiled(book_sheild)//编译视野域
+
+trunout(complied_sheeting_sheild)
+
+turnyield(jeep_FLOATING_yield）//轮转jeep视野域并迁移优化
+
+turnflooding(enable)//使能flooding
+
+option(*field)//强定义观点中浮点域
+turn_searchment(book_rooted）//调查订阅者协议根源
+option_out_turnyeild(pole)
+turn_sheeting(deepth)//优化深度
+option(idle)//回归idle文件
+
+SWEEP(hidden_traement)//清洗隐含trae
+
+sweep(shooting_yield)//清洗目标域
+
+sweep（loaded_toyed）
+sweep(duide)
+return (default)
+
+option(*idle++)//idle文件加成序列
+
+if  default>= 0
+{
+    return (default)
+}
+
+if sweep(shooting_yield)
+{
+    return (sweep_looping)
+}
+
+if search(sweep)//如果搜索到遍历解，返回idle
+
+return  (idle)
+
+if (clear_tree.node)
+
+clear(dosearch)//做重调查清洗
+
+sweep_looping(jeep_FLOATING_yield)
+
+if (index==0)
+{
+    return(jeep_toyed)//如果索引确定，返回工具引用
+jeep_toyed==clear_node_test_treepoint(new_shown,olded_shown)//测试树点新旧交叉使用
+
+}
+
+if (clear_shooting==becache_loading_toyed)
+
+layer_loading==sheeting_LOOPING_layered//加载循环布局
+
+if(layer_shooting_decode_fly)
+layer_shooting_decode_fly==left_node//左侧编码为命中解码迁移布局
+layer_loading==seek+1//最大搜索加载到加载布局
+
+if (rebuilding_layer_sheet is none)
+
+simple_layer==showen_decline_floated_layer_loading//加载迁移布局加载到简单布局
+displayed=layer_shooting_encode_layer_loading_timeshot//布局加载时间戳为演示
+
+loading_sheet=hash(simple_layer)
+loading_layer=hash(*user_onshipiing)
+
+rebuilding_layer_sheet =book(user_cluster)
+rebuliding_toyed_sheeting=ask(toyed)
+
+default()//最优带划分
+
+sweep_looping(default(0))//循环扫频最优带
+
